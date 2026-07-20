@@ -9,7 +9,7 @@ Frontend Developer with 4 years of experience, focused on React.js, Redux, and T
 - 🌱 Always learning new tools and best practices in the frontend ecosystem
 - 📫 Reach me on LinkedIn: https://www.linkedin.com/in/murod-shahriddinov-679252215/
 - 🤖 Currently learning Python & AI/ML — exploring OpenAI APIs and machine learning fundamentals
-- 🌐 Portfolio: https://shahriddinov-murod.verc
+- 🌐 Portfolio: https://shahriddinov-murod.vercel.app/
 
 ### Featured projects
 
